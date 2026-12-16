@@ -107,6 +107,10 @@ import lakshitaG from "./Domain Info/images/WEB DEV/lakshita-g.png";
 import autiSahasraImg from "./Domain Info/images/WomenInTech/auti_sahasra.jpg";
 import kampalliPallaviImg from "./Domain Info/images/WomenInTech/kampalli_pallavi.jpg";
 import yasaswiniLeadImg from "./Domain Info/images/WomenInTech/yasaswini_lead.jpg";
+import sriHansikaLeadImg from "./Domain Info/images/WEB DEV/sri_hansika_lead.jpg";
+import amruthImg from "./Domain Info/images/WEB DEV/amruth.jpg";
+import santoshImg from "./Domain Info/images/WEB DEV/santosh.jpg";
+import sruthiSamiImg from "./Domain Info/images/WEB DEV/sruthi_sami.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -304,19 +308,32 @@ const data2026: OrgChartData = {
 };
 const data2027: OrgChartData = {
   ...data2026,
-  domainLeads: data2026.domainLeads.map((domain) =>
-    domain.role === "Women In Tech"
-      ? {
-          ...domain,
-          name: "Yasaswini",
-          img: yasaswiniLeadImg,
-          coordinators: [
-            { name: "Auti Sahasra", img: autiSahasraImg },
-            { name: "Kampalli Pallavi", img: kampalliPallaviImg },
-          ],
-        }
-      : domain
-  ),
+  domainLeads: data2026.domainLeads.map((domain) => {
+    if (domain.role === "WebDev") {
+      return {
+        ...domain,
+        name: "Sri Hansika Venigalla",
+        img: sriHansikaLeadImg,
+        coordinators: [
+          { name: "Amruth", img: amruthImg },
+          { name: "Santosh", img: santoshImg },
+          { name: "Sruthi Sami", img: sruthiSamiImg },
+        ],
+      };
+    }
+    if (domain.role === "Women In Tech") {
+      return {
+        ...domain,
+        name: "Yasaswini",
+        img: yasaswiniLeadImg,
+        coordinators: [
+          { name: "Auti Sahasra", img: autiSahasraImg },
+          { name: "Kampalli Pallavi", img: kampalliPallaviImg },
+        ],
+      };
+    }
+    return domain;
+  }),
 };
 const data2025: OrgChartData = {
   facultyAdvisor: {
