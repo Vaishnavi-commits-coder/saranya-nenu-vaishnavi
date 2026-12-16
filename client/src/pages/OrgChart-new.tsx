@@ -118,6 +118,12 @@ import sNaveenImg from "./Domain Info/images/CP/s_naveen.jpg";
 import saiRitheshLeadImg from "./Domain Info/images/AppDev/sai_rithesh_lead.jpg";
 import dPranaviImg from "./Domain Info/images/AppDev/d_pranavi.jpg";
 import satyaPrakashImg from "./Domain Info/images/AppDev/satya_prakash.jpg";
+import pavitraLeadImg from "./Domain Info/images/design/pavitra_lead.jpg";
+import ashwithaImg from "./Domain Info/images/design/ashwitha.jpg";
+import geethikaImg from "./Domain Info/images/design/geethika.jpg";
+import krishnaTejaImg from "./Domain Info/images/design/krishna_teja.jpg";
+import sriCharanImg from "./Domain Info/images/design/sri_charan.jpg";
+import vaishnaviImg from "./Domain Info/images/design/vaishnavi.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -348,6 +354,20 @@ const data2027: OrgChartData = {
         coordinators: [
           { name: "D Pranavi", img: dPranaviImg },
           { name: "Satya Prakash", img: satyaPrakashImg },
+        ],
+      };
+    }
+    if (domain.role === "Design and Social Media" && domain.name === "Vishnu Vardhan") {
+      return {
+        ...domain,
+        name: "Pavitra",
+        img: pavitraLeadImg,
+        coordinators: [
+          { name: "Ashwitha", img: ashwithaImg },
+          { name: "Geethika", img: geethikaImg },
+          { name: "Krishna Teja", img: krishnaTejaImg },
+          { name: "Sri Charan", img: sriCharanImg },
+          { name: "Vaishnavi", img: vaishnaviImg },
         ],
       };
     }
