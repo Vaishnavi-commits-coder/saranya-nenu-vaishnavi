@@ -132,6 +132,10 @@ import akashLead2027Img from "./Domain Info/images/ML/akash_lead_2027.jpg";
 import kaushikPLeadImg from "./Domain Info/images/ML/kaushik_p_lead.jpg";
 import vikramadityaImg from "./Domain Info/images/ML/vikramaditya_sai_p.jpg";
 import jignaImg from "./Domain Info/images/ML/jigna.jpg";
+import bShashankImg from "./Domain Info/images/TandC/b_shashank.jpg";
+import shaunAngelImg from "./Domain Info/images/TandC/shaun_angel.jpg";
+import ashrayaLeadImg from "./Domain Info/images/TandC/ashraya_lead.jpg";
+import vardhanLeadImg from "./Domain Info/images/TandC/vardhan_lead.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -421,6 +425,28 @@ const data2027: OrgChartData = {
         coordinators: [
           { name: "Nithya Hasini", img: nithyaHasiniImg },
           { name: "N Siddhartha", img: nSiddharthaImg },
+        ],
+      };
+    }
+    if (domain.role === "Testing and Cybersecurity" && domain.name === "Shahid Ameed") {
+      return {
+        ...domain,
+        name: "Ashraya",
+        img: ashrayaLeadImg,
+        coordinators: [
+          { name: "B Shashank", img: bShashankImg },
+          { name: "Shaun Angel", img: shaunAngelImg },
+        ],
+      };
+    }
+    if (domain.role === "Testing and Cybersecurity" && domain.name === "Harshitha Mandadi") {
+      return {
+        ...domain,
+        name: "Vardhan",
+        img: vardhanLeadImg,
+        coordinators: [
+          { name: "B Shashank", img: bShashankImg },
+          { name: "Shaun Angel", img: shaunAngelImg },
         ],
       };
     }
