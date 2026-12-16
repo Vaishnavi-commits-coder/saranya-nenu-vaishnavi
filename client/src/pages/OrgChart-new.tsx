@@ -136,6 +136,7 @@ import bShashankImg from "./Domain Info/images/TandC/b_shashank.jpg";
 import shaunAngelImg from "./Domain Info/images/TandC/shaun_angel.jpg";
 import ashrayaLeadImg from "./Domain Info/images/TandC/ashraya_lead.jpg";
 import vardhanLeadImg from "./Domain Info/images/TandC/vardhan_lead.jpg";
+import bhanuPrakashCoLeadImg from "./images/bhanu_prakash_colead.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -334,6 +335,13 @@ const data2026: OrgChartData = {
 const data2027: OrgChartData = {
   ...data2026,
   domainLeads: data2026.domainLeads.flatMap((domain) => {
+    if (domain.role.trim() === "Co") {
+      return {
+        ...domain,
+        name: "Bhanu Prakash",
+        img: bhanuPrakashCoLeadImg,
+      };
+    }
     if (domain.role === "WebDev") {
       return {
         ...domain,
