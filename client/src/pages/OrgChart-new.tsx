@@ -137,6 +137,7 @@ import shaunAngelImg from "./Domain Info/images/TandC/shaun_angel.jpg";
 import ashrayaLeadImg from "./Domain Info/images/TandC/ashraya_lead.jpg";
 import vardhanLeadImg from "./Domain Info/images/TandC/vardhan_lead.jpg";
 import bhanuPrakashCoLeadImg from "./images/bhanu_prakash_colead.jpg";
+import dlSarvaniLeadImg from "./images/dl_sarvani_lead.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -334,6 +335,7 @@ const data2026: OrgChartData = {
 };
 const data2027: OrgChartData = {
   ...data2026,
+  lead: { role: "", name: "D L Sarvani", img: dlSarvaniLeadImg },
   domainLeads: data2026.domainLeads.flatMap((domain) => {
     if (domain.role.trim() === "Co") {
       return {
