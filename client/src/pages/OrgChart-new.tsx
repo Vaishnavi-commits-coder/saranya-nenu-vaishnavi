@@ -115,6 +115,9 @@ import pavanKumarLeadImg from "./Domain Info/images/CP/pavan_kumar_lead.jpg";
 import khyathamPratikshaImg from "./Domain Info/images/CP/khyatham_pratiksha_reddy.jpg";
 import pSaiCharanImg from "./Domain Info/images/CP/p_sai_charan.jpg";
 import sNaveenImg from "./Domain Info/images/CP/s_naveen.jpg";
+import saiRitheshLeadImg from "./Domain Info/images/AppDev/sai_rithesh_lead.jpg";
+import dPranaviImg from "./Domain Info/images/AppDev/d_pranavi.jpg";
+import satyaPrakashImg from "./Domain Info/images/AppDev/satya_prakash.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -334,6 +337,17 @@ const data2027: OrgChartData = {
           { name: "Khyatham Pratiksha Reddy", img: khyathamPratikshaImg },
           { name: "P Sai Charan", img: pSaiCharanImg },
           { name: "S Naveen", img: sNaveenImg },
+        ],
+      };
+    }
+    if (domain.role === "AppDev") {
+      return {
+        ...domain,
+        name: "Sai Rithesh Domakuntla",
+        img: saiRitheshLeadImg,
+        coordinators: [
+          { name: "D Pranavi", img: dPranaviImg },
+          { name: "Satya Prakash", img: satyaPrakashImg },
         ],
       };
     }
