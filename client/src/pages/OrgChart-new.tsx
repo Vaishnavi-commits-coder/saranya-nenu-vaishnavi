@@ -357,8 +357,8 @@ const data2027: OrgChartData = {
         name: "Yasaswini",
         img: yasaswiniLeadImg,
         coordinators: [
+          { name: "Pallavi Kampalli", img: kampalliPallaviImg },
           { name: "Auti Sahasra", img: autiSahasraImg },
-          { name: "Kampalli Pallavi", img: kampalliPallaviImg },
         ],
       };
     }
