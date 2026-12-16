@@ -128,6 +128,10 @@ import abdulRaheemLeadImg from "./Domain Info/images/design/abdul_raheem_lead.jp
 import sriHarshithaLeadImg from "./Domain Info/images/Hardware/sri_harshitha_lead.jpg";
 import nithyaHasiniImg from "./Domain Info/images/Hardware/nithya_hasini.jpg";
 import nSiddharthaImg from "./Domain Info/images/Hardware/n_siddhartha.jpg";
+import akashLead2027Img from "./Domain Info/images/ML/akash_lead_2027.jpg";
+import kaushikPLeadImg from "./Domain Info/images/ML/kaushik_p_lead.jpg";
+import vikramadityaImg from "./Domain Info/images/ML/vikramaditya_sai_p.jpg";
+import jignaImg from "./Domain Info/images/ML/jigna.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -325,7 +329,7 @@ const data2026: OrgChartData = {
 };
 const data2027: OrgChartData = {
   ...data2026,
-  domainLeads: data2026.domainLeads.map((domain) => {
+  domainLeads: data2026.domainLeads.flatMap((domain) => {
     if (domain.role === "WebDev") {
       return {
         ...domain,
@@ -349,6 +353,26 @@ const data2027: OrgChartData = {
           { name: "S Naveen", img: sNaveenImg },
         ],
       };
+    }
+    if (domain.role === "AIML") {
+      const aimlCoordinators = [
+        { name: "Vikramaditya Sai P", img: vikramadityaImg },
+        { name: "Jigna", img: jignaImg },
+      ];
+      return [
+        {
+          ...domain,
+          name: "Akash",
+          img: akashLead2027Img,
+          coordinators: aimlCoordinators,
+        },
+        {
+          ...domain,
+          name: "Kaushik P",
+          img: kaushikPLeadImg,
+          coordinators: aimlCoordinators,
+        },
+      ];
     }
     if (domain.role === "AppDev") {
       return {
