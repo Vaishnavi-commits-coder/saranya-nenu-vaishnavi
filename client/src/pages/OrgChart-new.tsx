@@ -138,6 +138,11 @@ import ashrayaLeadImg from "./Domain Info/images/TandC/ashraya_lead.jpg";
 import vardhanLeadImg from "./Domain Info/images/TandC/vardhan_lead.jpg";
 import bhanuPrakashCoLeadImg from "./images/bhanu_prakash_colead.jpg";
 import dlSarvaniLeadImg from "./images/dl_sarvani_lead.jpg";
+import rSathwikaLeadImg from "./Domain Info/images/MANAGEMENT/r_sathwika_reddy_lead.jpg";
+import vindyaDImg from "./Domain Info/images/MANAGEMENT/vindya_d.jpg";
+import anishImg from "./Domain Info/images/MANAGEMENT/anish.jpg";
+import nischalImg from "./Domain Info/images/MANAGEMENT/nischal.jpg";
+import rakshithaImg from "./Domain Info/images/MANAGEMENT/rakshitha.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -365,6 +370,19 @@ const data2027: OrgChartData = {
           { name: "Khyatham Pratiksha Reddy", img: khyathamPratikshaImg },
           { name: "P Sai Charan", img: pSaiCharanImg },
           { name: "S Naveen", img: sNaveenImg },
+        ],
+      };
+    }
+    if (domain.role === "Management") {
+      return {
+        ...domain,
+        name: "R. Sathwika Reddy",
+        img: rSathwikaLeadImg,
+        coordinators: [
+          { name: "Vindya D", img: vindyaDImg },
+          { name: "Anish", img: anishImg },
+          { name: "Nischal", img: nischalImg },
+          { name: "Rakshitha", img: rakshithaImg },
         ],
       };
     }
