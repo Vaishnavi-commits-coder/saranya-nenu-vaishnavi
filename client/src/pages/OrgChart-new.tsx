@@ -125,6 +125,9 @@ import krishnaTejaImg from "./Domain Info/images/design/krishna_teja.jpg";
 import sriCharanImg from "./Domain Info/images/design/sri_charan.jpg";
 import vaishnaviImg from "./Domain Info/images/design/vaishnavi.jpg";
 import abdulRaheemLeadImg from "./Domain Info/images/design/abdul_raheem_lead.jpg";
+import sriHarshithaLeadImg from "./Domain Info/images/Hardware/sri_harshitha_lead.jpg";
+import nithyaHasiniImg from "./Domain Info/images/Hardware/nithya_hasini.jpg";
+import nSiddharthaImg from "./Domain Info/images/Hardware/n_siddhartha.jpg";
 import Popover from "./Popover";
 import GlassCard from "./GlassCard";
 import star from "../orgchart/star.png"
@@ -383,6 +386,17 @@ const data2027: OrgChartData = {
           { name: "Krishna Teja", img: krishnaTejaImg },
           { name: "Sri Charan", img: sriCharanImg },
           { name: "Vaishnavi", img: vaishnaviImg },
+        ],
+      };
+    }
+    if (domain.role === "Hardware") {
+      return {
+        ...domain,
+        name: "Sri Harshitha Yalla",
+        img: sriHarshithaLeadImg,
+        coordinators: [
+          { name: "Nithya Hasini", img: nithyaHasiniImg },
+          { name: "N Siddhartha", img: nSiddharthaImg },
         ],
       };
     }
