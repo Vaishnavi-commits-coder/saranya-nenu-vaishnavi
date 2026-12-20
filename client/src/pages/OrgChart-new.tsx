@@ -946,7 +946,7 @@ const OrgChart = () => {
 
             </div>
 
-            <div className="w-full max-w-[960px] grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 px-4 justify-items-center">
+            <div className="relative z-10 w-full max-w-[960px] grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 px-4 justify-items-center">
               {[
                 { name: "D L Sarvani", img: dlSarvaniLeadImg },
                 { name: "Bhanu Prakash", img: bhanuPrakashCoLeadImg },
@@ -1004,7 +1004,7 @@ const OrgChart = () => {
             <img
               src={arcPink}
               alt="arrow"
-              className="hidden [@media(min-width:1300px)]:block absolute right-[3%] 2xl:right-[10%] bottom-[38px] h-40 w-auto"
+              className="hidden [@media(min-width:1300px)]:block absolute right-[1%] 2xl:right-[3%] bottom-[38px] h-36 w-auto pointer-events-none"
             />
           </div>
         )}
@@ -1026,7 +1026,7 @@ const OrgChart = () => {
               className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-normal tracking-tight 
               bg-yellow-400 border-2 border-black px-4 sm:px-6 md:px-8 py-2 sm:py-3 md:py-4 rounded-xl md:rounded-2xl text-center"
             >
-              Chapter's Organizer
+              Chapter Lead
             </h2>
 
             <img src={brackets} alt="bracket" className="h-10 sm:h-12 md:h-16 w-auto scale-x-[-1]" />
