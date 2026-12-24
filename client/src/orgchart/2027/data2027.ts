@@ -5,10 +5,10 @@ import dlSarvaniLeadImg from "./images/chapter-organizers/dl_sarvani_lead.jpg";
 import bhanuPrakashCoLeadImg from "./images/chapter-organizers/bhanu_prakash_colead.jpg";
 
 // WebDev
-import sriHansikaLeadImg from "./images/webdev/sri_hansika_lead.jpg";
-import amruthImg from "./images/webdev/amruth.jpg";
-import santoshImg from "./images/webdev/santosh.jpg";
-import sruthiSamiImg from "./images/webdev/sruthi_sami.jpg";
+import sriHansikaLeadImg from "./images/webdev/sri_hansika_lead.png";
+import amruthImg from "./images/webdev/amruth.png";
+import santoshImg from "./images/webdev/santosh.png";
+import sruthiSamiImg from "./images/webdev/sruthi_sami.png";
 
 // CP
 import pavanKumarLeadImg from "./images/cp/pavan_kumar_lead.jpg";
@@ -103,7 +103,7 @@ export function buildData2027(baseData: OrgChartData): OrgChartData {
             ...domain,
             name: "Sri Hansika Venigalla",
             img: sriHansikaLeadImg,
-            headerColor: "#34A853",
+            headerColor: "#4285F4",
             coordinators: [
               { name: "Amruth", img: amruthImg },
               { name: "Santosh", img: santoshImg },
