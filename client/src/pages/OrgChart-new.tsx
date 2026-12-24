@@ -1022,8 +1022,8 @@ const OrgChart = () => {
           </div>
 
           <div
-            className="w-full max-w-xl bg-white border-2 border-[#1A1A1A] rounded-xl overflow-hidden
-            shadow-[4px_4px_0px_#1A1A1A] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#1A1A1A]
+            className="w-full max-w-[260px] sm:max-w-[280px] md:max-w-[300px] bg-white border-2 border-[#1A1A1A] rounded-xl overflow-hidden
+            shadow-[4px_4px_0px_#1A1A1A] transition-all duration-300 hover:-translate-y-1 hover:shadow-[6px_6px_0px_#1A1A1A]
             relative z-10"
           >
             <div
@@ -1033,44 +1033,41 @@ const OrgChart = () => {
               <img
                 src={leadCircles}
                 alt="decorative circles"
-                className="h-3.5 sm:h-4 w-auto object-contain select-none pointer-events-none"
+                className="h-3.5 w-auto object-contain select-none pointer-events-none"
               />
-              <span className="text-[10px] sm:text-[11px] tracking-wider uppercase text-gray-600 desc">
+              <span className="text-[10px] tracking-wider uppercase text-gray-600 desc">
                 lead • {year}
               </span>
             </div>
 
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6 px-5 sm:px-7 py-5 sm:py-6">
-              <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-5">
-                <div className="relative flex-shrink-0">
-                  <div
-                    className="absolute inset-0 translate-x-1 translate-y-1 rounded-full border border-[#1A1A1A]/30"
-                    style={{ backgroundColor: "rgba(255, 212, 39, 0.45)" }}
-                  />
-                  <img
-                    src={dataToDisplay.lead.img}
-                    alt={dataToDisplay.lead.name}
-                    className="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 object-cover rounded-full border-2 border-[#1A1A1A] bg-white"
-                  />
-                </div>
-
-                <div className="text-center sm:text-left">
-                  <p className="text-[11px] sm:text-xs uppercase tracking-widest text-[#9E6B00] font-medium desc mb-1">
-                    {dataToDisplay.lead.role ? `${dataToDisplay.lead.role} Lead` : "Lead"}
-                  </p>
-                  <h3
-                    className="text-lg sm:text-xl font-semibold text-[#1A1A1A]"
-                    style={{ fontFamily: '"Google Sans", sans-serif' }}
-                  >
-                    {dataToDisplay.lead.name}
-                  </h3>
-                </div>
+            <div className="flex flex-col items-center text-center px-6 py-5 sm:py-6">
+              <div className="relative flex-shrink-0">
+                <div
+                  className="absolute inset-0 translate-x-1 translate-y-1 rounded-full border border-[#1A1A1A]/30"
+                  style={{ backgroundColor: "rgba(255, 212, 39, 0.45)" }}
+                />
+                <img
+                  src={dataToDisplay.lead.img}
+                  alt={dataToDisplay.lead.name}
+                  className="relative w-[140px] h-[140px] sm:w-[160px] sm:h-[160px] md:w-[170px] md:h-[170px] object-cover rounded-full border-2 border-[#1A1A1A] bg-white"
+                />
               </div>
+
+              <h3
+                className="text-lg font-semibold text-[#1A1A1A] mt-4"
+                style={{ fontFamily: '"Google Sans", sans-serif' }}
+              >
+                {dataToDisplay.lead.name}
+              </h3>
+
+              <p className="text-xs uppercase tracking-widest text-[#9E6B00] font-medium desc mt-1">
+                {dataToDisplay.lead.role ? `${dataToDisplay.lead.role} Lead` : "Lead"}
+              </p>
 
               <img
                 src={leadGlobe}
                 alt="globe"
-                className="w-16 sm:w-20 md:w-24 h-auto object-contain select-none pointer-events-none flex-shrink-0"
+                className="w-10 h-auto mt-3 object-contain select-none pointer-events-none"
               />
             </div>
           </div>
