@@ -107,10 +107,10 @@ import lakshitaG from "./Domain Info/images/WEB DEV/lakshita-g.png";
 import autiSahasraImg from "./Domain Info/images/WomenInTech/auti_sahasra.jpg";
 import kampalliPallaviImg from "./Domain Info/images/WomenInTech/kampalli_pallavi.jpg";
 import yasaswiniLeadImg from "./Domain Info/images/WomenInTech/yasaswini_lead.jpg";
-import sriHansikaLeadImg from "./Domain Info/images/WEB DEV/sri_hansika_lead.jpg";
-import amruthImg from "./Domain Info/images/WEB DEV/amruth.jpg";
-import santoshImg from "./Domain Info/images/WEB DEV/santosh.jpg";
-import sruthiSamiImg from "./Domain Info/images/WEB DEV/sruthi_sami.jpg";
+import sriHansikaLeadImg from "./Domain Info/images/WEB DEV/sri_hansika_lead.png";
+import amruthImg from "./Domain Info/images/WEB DEV/amruth.png";
+import santoshImg from "./Domain Info/images/WEB DEV/santosh.png";
+import sruthiSamiImg from "./Domain Info/images/WEB DEV/sruthi_sami.png";
 import pavanKumarLeadImg from "./Domain Info/images/CP/pavan_kumar_lead.jpg";
 import khyathamPratikshaImg from "./Domain Info/images/CP/khyatham_pratiksha_reddy.jpg";
 import pSaiCharanImg from "./Domain Info/images/CP/p_sai_charan.jpg";
@@ -150,9 +150,9 @@ import { BsInstagram, BsLinkedin } from "react-icons/bs";
 import "../styles/org.css";
 import slants from "../orgchart/slants.png";
 import brackets from "../orgchart/brackets.png"
-import arrow from "../orgchart/arrow.png"
+import leadGlobe from "../orgchart/lead-globe.png"
 import doodles from "../orgchart/doodles.png"
-import arc from "../orgchart/arc.png"
+import leadCircles from "../orgchart/lead-circles.png"
 import arrowPink from "../orgchart/arrow-pink.png"
 import arcPink from "../orgchart/arc-pink.png"
 
@@ -340,6 +340,7 @@ const data2026: OrgChartData = {
 
   ],
 };
+
 const data2027: OrgChartData = {
   ...data2026,
   lead: { role: "", name: "D L Sarvani", img: dlSarvaniLeadImg },
@@ -360,7 +361,7 @@ const data2027: OrgChartData = {
         ...domain,
         name: "Sri Hansika Venigalla",
         img: sriHansikaLeadImg,
-        headerColor: "#34A853",
+        headerColor: "#4285F4",
         coordinators: [
           { name: "Amruth", img: amruthImg },
           { name: "Santosh", img: santoshImg },
@@ -1010,84 +1011,69 @@ const OrgChart = () => {
         )}
 
         <div
-          className="w-full pt-5 pb-16 flex flex-col items-center px-2 relative"
-          style={{ background: "#FFE8A5" }}
+          className="w-full py-10 sm:py-12 flex flex-col items-center px-4 sm:px-6 relative overflow-hidden"
+          style={{ backgroundColor: "#ffe7a5" }}
         >
-          <img
-            src={arrow}
-            alt="arrow"
-            className="hidden [@media(min-width:1300px)]:block absolute left-[25%] top-[64px] h-20 w-auto"
-          />
-          <div className="flex items-center gap-2 sm:gap-3 mt-8 sm:mt-10 mb-6 sm:mb-8 flex-wrap justify-center">
+          <div className="text-center mb-5 sm:mb-6 relative z-10">
 
-            <img src={brackets} alt="bracket" className="h-10 sm:h-12 md:h-16 w-auto" />
-
-            <h2
-              className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-normal tracking-tight 
-              bg-yellow-400 border-2 border-black px-4 sm:px-6 md:px-8 py-2 sm:py-3 md:py-4 rounded-xl md:rounded-2xl text-center"
-            >
-              Chapter's Organizer
+            <h2 className="text-xl sm:text-2xl font-normal tracking-tight text-[#1A1A1A]">
+              LEAD
             </h2>
-
-            <img src={brackets} alt="bracket" className="h-10 sm:h-12 md:h-16 w-auto scale-x-[-1]" />
-
           </div>
 
-          <div className="w-full max-w-[260px] sm:max-w-[300px] flex justify-center">
+          <div
+            className="w-full max-w-xl bg-white border-2 border-[#1A1A1A] rounded-xl overflow-hidden
+            shadow-[4px_4px_0px_#1A1A1A] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#1A1A1A]
+            relative z-10"
+          >
             <div
-              className="border-2 relative border-gray-400
-              transition-all duration-300 hover:-translate-y-1 hover:shadow-sm
-              w-full flex flex-col items-center
-              py-5 sm:py-6 md:py-8 px-4 sm:px-5 md:px-6"
-              style={{ background: "#FFE8A5" }}
+              className="flex items-center justify-between px-4 py-2 border-b-2 border-[#1A1A1A]"
+              style={{ backgroundColor: "#FFF5D6" }}
             >
-              <div className="text-black text-center">
-                <img
-                  src={dataToDisplay.lead.img}
-                  alt={dataToDisplay.lead.role}
-                  className="w-[110px] h-[110px] sm:w-[140px] sm:h-[140px] md:w-[170px] md:h-[170px] object-cover rounded-full"
-                />
+              <img
+                src={leadCircles}
+                alt="decorative circles"
+                className="h-3.5 sm:h-4 w-auto object-contain select-none pointer-events-none"
+              />
+              <span className="text-[10px] sm:text-[11px] tracking-wider uppercase text-gray-600 desc">
+                lead • {year}
+              </span>
+            </div>
 
-                <h2
-                  className="text-lg font-semibold mt-4"
-                  style={{ fontFamily: '"Google Sans", sans-serif' }}
-                >
-                  {dataToDisplay.lead.name}
-                </h2>
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6 px-5 sm:px-7 py-5 sm:py-6">
+              <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-5">
+                <div className="relative flex-shrink-0">
+                  <div
+                    className="absolute inset-0 translate-x-1 translate-y-1 rounded-full border border-[#1A1A1A]/30"
+                    style={{ backgroundColor: "rgba(255, 212, 39, 0.45)" }}
+                  />
+                  <img
+                    src={dataToDisplay.lead.img}
+                    alt={dataToDisplay.lead.name}
+                    className="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 object-cover rounded-full border-2 border-[#1A1A1A] bg-white"
+                  />
+                </div>
 
-                <p
-                  className="text-sm text-gray-500"
-                  style={{ fontFamily: '"Google Sans", sans-serif' }}
-                >
-                  {dataToDisplay.lead.role} Lead
-                </p>
+                <div className="text-center sm:text-left">
+                  <p className="text-[11px] sm:text-xs uppercase tracking-widest text-[#9E6B00] font-medium desc mb-1">
+                    {dataToDisplay.lead.role ? `${dataToDisplay.lead.role} Lead` : "Lead"}
+                  </p>
+                  <h3
+                    className="text-lg sm:text-xl font-semibold text-[#1A1A1A]"
+                    style={{ fontFamily: '"Google Sans", sans-serif' }}
+                  >
+                    {dataToDisplay.lead.name}
+                  </h3>
+                </div>
               </div>
 
-
-              <svg className="absolute h-6 w-6 -top-3 -left-3 text-black" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />
-              </svg>
-
-              <svg className="absolute h-6 w-6 -bottom-3 -left-3 text-black" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />
-              </svg>
-
-              <svg className="absolute h-6 w-6 -top-3 -right-3 text-black" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />
-              </svg>
-
-              <svg className="absolute h-6 w-6 -bottom-3 -right-3 text-black" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />
-              </svg>
-
+              <img
+                src={leadGlobe}
+                alt="globe"
+                className="w-16 sm:w-20 md:w-24 h-auto object-contain select-none pointer-events-none flex-shrink-0"
+              />
             </div>
           </div>
-
-          <img
-            src={arc}
-            alt="arrow"
-            className="hidden [@media(min-width:1300px)]:block absolute right-[25%] bottom-[38px] h-40 w-auto"
-          />
         </div>
 
         <div className="text-center mt-20 mb-20">
@@ -1199,17 +1185,17 @@ const OrgChart = () => {
 
                             <div
                               className={`grid ${person.coordinators.length === 2
-                                  ? "grid-cols-1 sm:grid-cols-2"
-                                  : person.coordinators.length === 3
-                                    ? "grid-cols-1 sm:grid-cols-2 md:grid-cols-3"
-                                    : person.coordinators.length >= 4
-                                      ? "grid-cols-2 sm:grid-cols-3 md:grid-cols-4"
-                                      : "grid-cols-1"
+                                ? "grid-cols-1 sm:grid-cols-2"
+                                : person.coordinators.length === 3
+                                  ? "grid-cols-1 sm:grid-cols-2 md:grid-cols-3"
+                                  : person.coordinators.length >= 4
+                                    ? "grid-cols-2 sm:grid-cols-3 md:grid-cols-4"
+                                    : "grid-cols-1"
                                 } gap-6 sm:gap-8 px-4 sm:px-6 md:px-8 py-6 justify-items-center`}
                             >
                               {person.coordinators.map((coord, i) => (
                                 <motion.div
-                                  key={coord.name} 
+                                  key={coord.name}
                                   className="flex flex-col items-center text-center"
                                   initial={{ opacity: 0, scale: 0.85 }}
                                   animate={{ opacity: 1, scale: 1 }}
@@ -1220,10 +1206,10 @@ const OrgChart = () => {
                                     src={coord.img}
                                     alt={coord.name}
                                     className={`${person.coordinators.length <= 2
-                                        ? "w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44"
-                                        : person.coordinators.length === 3
-                                          ? "w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40"
-                                          : "w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32"
+                                      ? "w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44"
+                                      : person.coordinators.length === 3
+                                        ? "w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40"
+                                        : "w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32"
                                       } object-cover mb-3`}
                                   />
 
